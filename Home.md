@@ -48,3 +48,17 @@ note: Google drive consider folder as files
 `[{"file_name": "testfile", "id": "1B71BHbdQZGEadadfGj3-BgU9dj6l_PIKRCU8mmF61S1zFY"},`
 `{"file_name": "testfile2", "id": "1B71BHbdQZGEadadfGj3-BgU9fgffl_PIKRCU8mmF61S1zFY"}]`
 
+### List starred files
+
+from pydriveV3 import Client
+
+client = Client('service_credentials.json')
+
+files = client.get_starred_files()
+
+print(files)
+
+**sample response**: 
+
+`[{"file_name": "testfile", "id": "1B71BHbdQZGEadadfGj3-BgU9dj6l_PIKRCU8mmF61S1zFY"},`
+`{"file_name": "testfile2", "id": "1B71BHbdQZGEadadfGj3-BgU9fgffl_PIKRCU8mmF61S1zFY"}]`
