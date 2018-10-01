@@ -17,4 +17,12 @@ note: Service account will be the owner of the files and folder created using th
 
 id is the unique identifier used by google drive
 
-# 
+### List all folders
+`from pydriveV3 import Client`
+
+`client = Client('service_credentials.json')`
+
+`folders = client.get_all_folder()`
+
+`print(folders)`
+
