@@ -77,3 +77,18 @@ print(files)
 
 `[{"file_name": "testfile", "id": "1B71BHbdQZGEadadfGj3-BgU9dj6l_PIKRCU8mmF61S1zFY"},`
 `{"file_name": "testfile2", "id": "1B71BHbdQZGEadadfGj3-BgU9fgffl_PIKRCU8mmF61S1zFY"}]`
+
+### List trashed files
+
+`from pydriveV3 import Client`
+
+`client = Client('service_credentials.json')`
+
+`files = client.get_trashed_files()`
+
+`print(files)`
+
+**sample response**: 
+
+`[{"file_name": "testfile", "id": "1B71BHbdQZGEadadfGj3-BgU9dj6l_PIKRCU8mmF61S1zFY"},`
+`{"file_name": "testfile2", "id": "1B71BHbdQZGEadadfGj3-BgU9fgffl_PIKRCU8mmF61S1zFY"}]`
