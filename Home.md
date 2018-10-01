@@ -34,3 +34,12 @@ id is the unique identifier used by google drive
 
 note: Google drive consider folder as files 
 
+### List starred folder
+`from pydriveV3 import Client`
+
+`client = Client('service_credentials.json')`
+
+`folders = client.get_starred_folder()`
+
+`print(folders)`
+
