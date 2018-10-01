@@ -92,3 +92,19 @@ print(files)
 
 `[{"file_name": "testfile", "id": "1B71BHbdQZGEadadfGj3-BgU9dj6l_PIKRCU8mmF61S1zFY"},`
 `{"file_name": "testfile2", "id": "1B71BHbdQZGEadadfGj3-BgU9fgffl_PIKRCU8mmF61S1zFY"}]`
+
+### List shared folder
+
+`from pydriveV3 import Client`
+
+`client = Client('service_credentials.json')`
+
+`folders = client.get_shared_folder()`
+
+`print(folders)`
+
+**sample response**: 
+
+`[{"file_name": "testfile", "id": "1B71BHbdQZGEadadfGj3-BgU9dj6l_PIKRCU8mmF61S1zFY"},`
+`{"file_name": "testfile2", "id": "1B71BHbdQZGEadadfGj3-BgU9fgffl_PIKRCU8mmF61S1zFY"}]`
+
